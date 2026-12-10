@@ -1,10 +1,10 @@
 {
   "id": "mxdnoa3",
-  "display_name": "Maximum oxygen saturation in NREM sleep with arousal in non-supine position with oxygen desaturation >= 3% from type I polysomnography",
+  "display_name": "Maximum oxygen desaturation in NREM sleep with arousal in non-supine position with oxygen desaturation >= 3% from type I polysomnography",
   "description": "",
   "type": "numeric",
   "units": "percent (%)",
   "labels": [
-    "maxlvlsa_snpo_ap3rhp5x3r_f1t1"
+    "maxlvlds_snpo_dsge3o_f1t1"
   ]
 }
